@@ -1,0 +1,7 @@
+# Core dependencies for benchmarks
+torch
+numpy
+packaging
+
+# attention-gym benchmark with visualization dependencies
+attn-gym[viz] @ git+https://github.com/meta-pytorch/attention-gym.git
