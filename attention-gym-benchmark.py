@@ -1,3 +1,5 @@
+#!/usr/bin/env python
+
 ### Pulled from https://raw.githubusercontent.com/meta-pytorch/attention-gym/refs/heads/main/examples/benchmark.py
 ### Modified to run against smaller consumer GPUs w/ >8GB VRAM
 

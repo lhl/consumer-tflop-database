@@ -1,0 +1,6 @@
+[submodule "memtest_vulkan"]
+	path = memtest_vulkan
+	url = https://github.com/GpuZelenograd/memtest_vulkan
+[submodule "rocm_bandwidth_test"]
+	path = rocm_bandwidth_test
+	url = https://github.com/ROCm/rocm_bandwidth_test
